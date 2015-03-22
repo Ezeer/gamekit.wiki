@@ -18,7 +18,7 @@
 * [[Nodal Logic Design]]
 * [[Node Editor]]
 * [[OgreKit]]
-* [[OgreKit Game Logc]]
+* [[OgreKit Game Logic]]
 * [[Property Script]]
 * [[Related Work]]
 * [[Source Release]]
