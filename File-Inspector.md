@@ -1,18 +1,16 @@
 # Introduction
 
-File Binary Tables or FBT, is a data serialization system which provides a means to store classes and structures into a set of tables.
-It is derived from the .blend file format, with the idea of making it customizable and reusable in many other projects wishing to use the
-same serialization methods. It has been written from the ground up to be released under the zlib license.
+The File Inspector, is a tool that will aid in writing and debugging the FileBinaryTables library and FBT compatible files. It contains a simple text editor, with a built in version of the makefbt program to build and translate, the source into compiled tables.  
 
-## Current State
 
-The current state, may be checked out here.
+## Plans
 
-http://code.google.com/p/gamekit/source/browse/#svn/trunk/Tools/FileTools
+  - It should display pointer relationship graphs
+  - It should provide a way to visualize the actual class / structure data
+  - It should be able to reverse file tables back into C/C++ headers.
 
-It will always remain independent from OgreKit/GameKit and dependency free, so it can be easily extracted and used in other projects.
 
-A full specification on the inner workings, will be written if there is a demand for it.
-Since it is almost identical to the .blend format, detailed information on the .blend file structure may be found here
+## Ideas
 
-http://www.atmind.nl/blender/mystery_ot_blend.html
+  - Generating an XML Schema and an automatic XML parser
+  - Generating ASCII tables and an automatic ASCII parser
