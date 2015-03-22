@@ -1,5 +1,4 @@
-
-* [[Updates]]
+Copy of the googlecode-wiki. No real order,yet:
 * [[Animation System]]
 * [[AnimKit]]
 * [[Blender Addon]]
@@ -22,4 +21,4 @@
 * [[Property Script]]
 * [[Related Work]]
 * [[Source Release]]
-
+* [[Updates]]
