@@ -1,1 +1,2 @@
-Welcome to the gamekit wiki!
+
+[[Updates|Updates]]
