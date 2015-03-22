@@ -1,2 +1,2 @@
 
-[[Updates|Updates]]
+[[Updates]]
