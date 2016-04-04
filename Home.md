@@ -1,4 +1,8 @@
-Copy of the googlecode-wiki. No real order,yet:
+***
+![sitelogo](http://gamekit.org/forum/styles/prosilver/imageset/site_logo.gif)  
+### GAMEKIT'S WIKI
+***
+ Copy of the googlecode-wiki. No real order,yet:
 * [[Animation System]]
 * [[AnimKit]]
 * [[Blender Addon]]
