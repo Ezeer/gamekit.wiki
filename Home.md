@@ -22,7 +22,6 @@ In detail :
 * [[AnimKit]]
 * [[Blender Addon]]
 * [[Blender Textures]]
-
 * [[Coding Guidelines]]
 * [[Direct Links to useful forum topics]]
 * [[FF and blend file format]]
