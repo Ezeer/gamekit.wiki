@@ -16,7 +16,12 @@ In detail :
    
 * [[Building]]   
    
-***
+***   
+# Graphics backend for GameKit   
+* [[OgreKit]] 
+* [[IrrKit]]   
+***  
+
  Copy of the googlecode-wiki. No real order,yet:
 * [[Animation System]]
 * [[AnimKit]]
@@ -28,12 +33,10 @@ In detail :
 * [[File Binary Tables]]
 * [[File Inspector]]
 * [[Game Data]]
-* [[IrrKit]]
 * [[Logic Brick Design]]
 * [[Lua Bindings]]
 * [[Nodal Logic Design]]
 * [[Node Editor]]
-* [[OgreKit]]
 * [[OgreKit Game Logic]]
 * [[Property Script]]
 * [[Related Work]]
