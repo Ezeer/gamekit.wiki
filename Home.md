@@ -21,7 +21,6 @@ For further information on GameKit using Ogre, please check out the QuickstartGu
 * [[File Binary Tables]]
 * [[File Inspector]]
 * [[Game Data]]
-* [[GameKit]]
 * [[IrrKit]]
 * [[Logic Brick Design]]
 * [[Lua Bindings]]
