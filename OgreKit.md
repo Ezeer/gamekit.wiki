@@ -6,4 +6,6 @@ GameKit has a graphics backend for Ogre, called OgreKit and one for Irrlicht cal
 
 # Details
 
+* [[OgreKit Game Logic]]   
+
 To be done.
