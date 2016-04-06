@@ -23,12 +23,14 @@ In detail :
 * [[IrrKit]]   
 ***  
 
-# How to : 
-
+# How to   
+  
+todo...
 ***
 
-# Tutorials
+# Tutorials   
 
+todo...
 ***
 
  Copy of the googlecode-wiki. No real order,yet:
