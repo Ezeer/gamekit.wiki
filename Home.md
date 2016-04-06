@@ -8,7 +8,7 @@ A cross-platform 3D game engine using Ogre or Irrlicht and Bullet for Windows, L
 Only OgreKit is currently under active development. In the future it would be nice if we could develop some graphics renderer abstraction that brings OgreKit and IrrKit under the same development branch or trunk.
 
  - See also the [gamekit quickstart guide](http://code.google.com/p/gamekit/wiki/QuickstartGuide) and check out this [forum topic on Blender Artists](http://blenderartists.org/forum/showthread.php?t=155310)  
- _ visit us in the official forum : http://gamekit.org/forum/index.php 
+ - visit us in the official forum : http://gamekit.org/forum/index.php 
 
 ***   
 # building GameKit
