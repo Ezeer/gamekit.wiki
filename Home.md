@@ -23,6 +23,14 @@ In detail :
 * [[IrrKit]]   
 ***  
 
+# How to : 
+
+***
+
+# Tutorials
+
+***
+
  Copy of the googlecode-wiki. No real order,yet:
 * [[Animation System]]
 * [[AnimKit]]
